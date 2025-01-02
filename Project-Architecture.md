@@ -1,4 +1,3 @@
-```
 ## 🏗️ **Project Architecture**
 
 CocoaNews is built with modern iOS development practices to demonstrate efficient and scalable architecture. Below is an overview of the key components and design patterns used in the project.
@@ -10,7 +9,6 @@ CocoaNews is built with modern iOS development practices to demonstrate efficien
 The app follows the **MVVM (Model-View-ViewModel)** design pattern, ensuring separation of concerns between the UI, business logic, and data management. This structure promotes maintainability, testability, and clarity.
 
 ```
-CocoaNews
 CocoaNews
 ├── AppConfig
 │   ├── Assets.xcassets
