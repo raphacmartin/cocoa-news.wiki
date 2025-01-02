@@ -1,4 +1,3 @@
-```
 ## 🚀 **Roadmap**
 
 CocoaNews is a work in progress, and we have several exciting features planned for future releases. Below is a list of upcoming improvements and features that will be added to the app:
@@ -94,4 +93,3 @@ tbd
 ---
 
 We look forward to your contributions and thank you for helping improve CocoaNews!
-```
