@@ -10,7 +10,8 @@ The CocoaNews project aims to demonstrate technical skills and best practices in
 
 The CocoaNews app was created with the following objectives:  
 - Learn and explore integration with RESTful APIs.  
-- Experiment with **Combine** and **SwiftUI** in legacy apps that uses **RxSwift** and **UIKit**.  
+- Experiment with **Combine** and **SwiftUI** in legacy apps that uses **RxSwift** and **UIKit**.
+- Implement real-world feature flags plaftorms, such as [Unleash](https://www.getunleash.io/)
 - Practice organizing code using the **MVVM** design pattern.  
 - Showcase technical expertise in a portfolio project.
 
