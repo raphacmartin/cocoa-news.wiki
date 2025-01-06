@@ -32,6 +32,8 @@ CocoaNews allows users to select their favorite news categories. These preferenc
 - Display a horizontal list of the latest headlines based on their preferences
 - View "See All" to explore more articles in a selected category
 
+![Mockups and Diagrams of how session and favorites works](https://github.com/user-attachments/assets/a426fd8e-e745-4da2-b5c4-9fdc5716343c)
+
 ---
 
 ### 🌟 **Future Enhancements**
