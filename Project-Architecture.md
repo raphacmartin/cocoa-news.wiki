@@ -61,4 +61,3 @@ TBD
 ---
 
 This architecture promotes modularity, testability, and easy maintainability, which are essential for scaling the app and adding new features over time. 
-```
