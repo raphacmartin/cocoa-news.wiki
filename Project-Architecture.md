@@ -37,20 +37,92 @@ CocoaNews
 
 ---
 
-### ** Data Layer
-TBD
+<details>
+   <summary>App Metadata</summary>
+Provides static information about the app (e.g., version numbers) to decouple business logic from static calls to `Bundle` and enable dependency injection.
 
-### ** Model Layer
-TBD
+---
 
-### ** Network Layer
-TBD
+### Structure
 
-### ** Configuration Layer
-TBD
+#### Protocol: `AppMetadataProvider`
+Defines the contract for app metadata retrieval.
 
-### ** UI Layer
-TBD
+**Properties:**
+- `bundleVersion: Int` - Returns the app's bundle version.
+
+#### Implementation: `DefaultAppMetadata`
+Concrete implementation retrieving data from `Bundle.main`.
+
+```swift
+class DefaultAppMetadata: AppMetadataProvider {
+    var bundleVersion: Int {
+        Int(Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "0") ?? 0
+    }
+}
+```
+
+---
+
+### Examples
+
+#### Business Logic
+```swift
+class MyBusinessLogic {
+    private let appMetadata: AppMetadataProvider
+    
+    init(appMetadata: AppMetadataProvider) {
+        self.appMetadata = appMetadata
+    }
+    
+    func executeLogic() {
+        if appMetadata.bundleVersion > 10 {
+            // Perform actions
+        }
+    }
+}
+
+let metadataProvider = DefaultAppMetadata()
+let businessLogic = MyBusinessLogic(appMetadata: metadataProvider)
+businessLogic.executeLogic()
+```
+
+#### Testing
+```swift
+class MockAppMetadata: AppMetadataProvider {
+    var bundleVersion: Int = 20
+}
+
+let mockMetadata = MockAppMetadata()
+let businessLogic = MyBusinessLogic(appMetadata: mockMetadata)
+businessLogic.executeLogic()
+```
+</details>
+
+<details>
+   <summary>Data Layer</summary>
+   TBD
+</details>
+
+<details>
+   <summary>Model Layer</summary>
+   TBD
+</details>
+
+<details>
+   <summary>Network Layer</summary>
+   TBD
+</details>
+
+<details>
+   <summary>Configuration Layer</summary>
+   TBD
+</details>
+
+<details>
+   <summary>UI Layer</summary>
+   TBD
+</details>
 
 ---
 
